@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none" role="img" aria-label="CasaNest Product Placeholder">
+  <rect width="800" height="1000" fill="#F2ECE1"/>
+  <rect x="48" y="48" width="704" height="904" rx="16" stroke="#E5DDD0" stroke-width="4"/>
+  <circle cx="400" cy="430" r="92" fill="#1F3A2E" fill-opacity="0.08"/>
+  <path d="M352 440L400 398L448 440" stroke="#1F3A2E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M368 430V476H432V430" stroke="#1F3A2E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M400 476C400 456 412 444 422 438C414 439 405 443 400 451C395 443 386 439 378 438C388 444 400 456 400 476Z" fill="#C4633E"/>
+  <text x="400" y="575" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="700" fill="#1F3A2E">CasaNest</text>
+  <text x="400" y="612" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#5C5852">Thoughtful Living, Beautiful Spaces.</text>
+</svg>

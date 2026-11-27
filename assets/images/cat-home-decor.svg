@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none" role="img" aria-label="CasaNest Home Decor">
+  <rect width="800" height="1000" fill="#F2ECE1"/>
+  <rect y="760" width="800" height="240" fill="#E2D7C3"/>
+  <!-- Stoneware Ceramic Vase Trio -->
+  <path d="M200 760C175 610 215 470 280 470C345 470 385 610 360 760H200Z" fill="#1F3A2E"/>
+  <rect x="252" y="425" width="56" height="55" rx="10" fill="#1F3A2E"/>
+  <path d="M350 760C330 560 385 370 465 370C545 370 600 560 580 760H350Z" fill="#C4633E"/>
+  <rect x="435" y="315" width="60" height="65" rx="12" fill="#C4633E"/>
+  <path d="M530 760C515 650 545 560 595 560C645 560 675 650 660 760H530Z" fill="#FAF7F2" stroke="#D5CBB8" stroke-width="6"/>
+</svg>

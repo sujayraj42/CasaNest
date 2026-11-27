@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" fill="none" role="img" aria-label="CasaNest Brand Emblem">
+  <rect width="40" height="40" rx="10" fill="#1F3A2E"/>
+  <path d="M9 20.5L20 11L31 20.5" stroke="#FAF7F2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12.5 18.5V29.5H27.5V18.5" stroke="#FAF7F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 29.5C20 24.5 23 21.5 25.5 20C23.5 20.2 21.3 21.2 20 23.2C18.7 21.2 16.5 20.2 14.5 20C17 21.5 20 24.5 20 29.5Z" fill="#C4633E"/>
+</svg>

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CasaNest — Thoughtful Living, Beautiful Spaces. Curated home decor, furniture, lighting, wall art, rugs, and decorative accessories.">
+  <title>CasaNest — Thoughtful Living, Beautiful Spaces.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo-emblem.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script defer src="js/products.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body data-page="home">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Reusable Sticky Navigation Bar (Rendered by js/app.js) -->
+  <header id="site-header" class="site-header" data-component="header"></header>
+
+  <main id="main-content" class="site-main">
+    <!-- 1. EDITORIAL HERO SECTION (Section 3.1) -->
+    <section class="hero" aria-labelledby="home-hero-heading">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow">CasaNest Atelier · 2026 Collection</span>
+          <h1 id="home-hero-heading" class="hero__title">Thoughtful Living, Beautiful Spaces.</h1>
+          <p class="hero__lead">
+            Discover handcrafted teak furniture, warm sculptural lighting, botanical wall art,
+            and organic home textiles designed to bring calm architectural warmth to every room.
+          </p>
+          <div class="hero__actions">
+            <a href="shop.html" class="btn btn-primary">Explore Collection &rarr;</a>
+            <a href="#trending" class="btn btn-outline">View Trending</a>
+          </div>
+
+          <ul class="hero__highlights" aria-label="Brand Highlights">
+            <li>
+              <span class="hero__stat-value">24 SKUs</span>
+              <span class="hero__stat-label">Artisanal Catalogue</span>
+            </li>
+            <li>
+              <span class="hero__stat-value">6 Rooms</span>
+              <span class="hero__stat-label">Curated Categories</span>
+            </li>
+            <li>
+              <span class="hero__stat-value">₹4,999+</span>
+              <span class="hero__stat-label">Free Demo Shipping</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__media">
+          <figure class="hero__figure">
+            <img
+              src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=85"
+              alt="Sunlit CasaNest living room with mid-century teak accent chair, solid wood coffee table, and stoneware vases"
+              class="hero__img"
+              onerror="this.onerror=null;this.src='assets/images/hero-interior.svg';"
+            >
+          </figure>
+          <div class="hero__caption">
+            <span>Featured Space: Warm Organic Living Room</span>
+            <span>Solid Teak · Natural Linen · Stoneware</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SHOP BY CATEGORY (Section 3.1 — 6 Categories) -->
+    <section id="categories" class="section" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Departments</span>
+            <h2 id="categories-heading">Shop by Category</h2>
+            <p class="section-header__subtitle">
+              Explore six thoughtfully organized interior categories crafted from sustainable timber, natural stone, handloom cotton, and brushed brass.
+            </p>
+          </div>
+          <a href="shop.html" class="btn btn-outline btn-inline">Browse All Categories</a>
+        </div>
+
+        <div id="home-categories-grid" class="category-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 3. FEATURED PRODUCTS (Section 3.1 — Dynamic 8-SKU Grid) -->
+    <section id="featured" class="section section--alt" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Editor's Selection</span>
+            <h2 id="featured-heading">Featured Signatures</h2>
+            <p class="section-header__subtitle">
+              Our most-loved pieces across furniture, lighting, wall art, decor, rugs, and accessories—ready to add directly to your cart or wishlist.
+            </p>
+          </div>
+          <a href="shop.html" class="btn btn-primary btn-inline">View Full Catalogue (24)</a>
+        </div>
+
+        <div id="home-featured-grid" class="products-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 4. TRENDING COLLECTIONS BENTO GRID (Section 3.1) -->
+    <section id="trending" class="section" aria-labelledby="trending-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Seasonal Lookbook</span>
+            <h2 id="trending-heading">Trending Collections</h2>
+            <p class="section-header__subtitle">
+              Three editorial interior stories pairing complementary textures, warm tones, and timeless silhouettes.
+            </p>
+          </div>
+        </div>
+
+        <div class="trending-grid">
+          <a href="shop.html?category=furniture" class="trending-card trending-card--featured">
+            <img
+              src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=80"
+              alt="Warm Minimalist Living furniture collection"
+              class="trending-card__img"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='assets/images/hero-interior.svg';"
+            >
+            <div class="trending-card__overlay">
+              <span class="trending-card__eyebrow">Collection 01 · Living Room</span>
+              <h3 class="trending-card__title">Warm Minimalist Living</h3>
+              <p class="trending-card__desc">
+                Sculpted solid teak seating, fluted oak consoles, and organic mango wood tables anchored in quiet luxury.
+              </p>
+              <span class="trending-card__link">Explore Furniture &rarr;</span>
+            </div>
+          </a>
+
+          <a href="shop.html?category=lighting" class="trending-card">
+            <img
+              src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=80"
+              alt="Artisanal Ambient Lighting collection"
+              class="trending-card__img"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='assets/images/cat-lighting.svg';"
+            >
+            <div class="trending-card__overlay">
+              <span class="trending-card__eyebrow">Collection 02 · Luminance</span>
+              <h3 class="trending-card__title">Artisanal Ambient Lighting</h3>
+              <p class="trending-card__desc">
+                Satin brass arcs, woven rattan pendants, and ribbed stoneware lamps for golden-hour warmth.
+              </p>
+              <span class="trending-card__link">Explore Lighting &rarr;</span>
+            </div>
+          </a>
+
+          <a href="shop.html?category=rugs-and-carpets" class="trending-card">
+            <img
+              src="https://images.unsplash.com/photo-1600166898405-da9535204843?auto=format&fit=crop&w=900&q=80"
+              alt="Natural Tactile Textures collection"
+              class="trending-card__img"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='assets/images/cat-rugs-and-carpets.svg';"
+            >
+            <div class="trending-card__overlay">
+              <span class="trending-card__eyebrow">Collection 03 · Textiles &amp; Rugs</span>
+              <h3 class="trending-card__title">Natural Tactile Textures</h3>
+              <p class="trending-card__desc">
+                Hand-tufted New Zealand wool rugs, braided jute rounds, and heirloom cotton throws.
+              </p>
+              <span class="trending-card__link">Explore Rugs &amp; Carpets &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROMOTIONAL BANNER (Section 3.1) -->
+    <section class="section" aria-labelledby="promo-heading" style="padding-top: 0;">
+      <div class="container">
+        <div class="promo-banner">
+          <div class="promo-banner__inner">
+            <div class="promo-banner__content">
+              <span class="badge badge--accent">Seasonal Atelier Privileges</span>
+              <h2 id="promo-heading" class="promo-banner__title">
+                Up to 27% Off Handcrafted Rugs, Lighting &amp; Solid Wood Furniture
+              </h2>
+              <p class="promo-banner__desc">
+                Refresh your living spaces with artisan-crafted pieces. Enjoy automatic free demonstration shipping on all orders of ₹4,999 or above.
+              </p>
+            </div>
+            <div class="promo-banner__action">
+              <a href="shop.html?sort=discount" class="btn btn-accent">Shop Highest Savings &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CUSTOMER TESTIMONIALS (Section 3.1) -->
+    <section class="section section--alt" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Homeowner Stories</span>
+            <h2 id="testimonials-heading">Loved in Thoughtful Homes</h2>
+            <p class="section-header__subtitle">
+              Hear from interior enthusiasts and homeowners who styled their spaces with CasaNest pieces.
+            </p>
+          </div>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-card__quote">
+                &ldquo;The Aurelia Teak Accent Chair and Kanso Ceramic Vase Trio completely transformed our reading corner. The wood grain and oatmeal linen feel truly boutique.&rdquo;
+              </p>
+            </div>
+            <div class="testimonial-card__footer">
+              <div class="testimonial-card__author">Ananya Mehta</div>
+              <div class="testimonial-card__location">Architect &amp; Homeowner · Mumbai</div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-card__quote">
+                &ldquo;We hung the Kora Handwoven Rattan Pendant over our dining table and paired it with the Sienna Cane Chairs. It casts the warmest evening glow.&rdquo;
+              </p>
+            </div>
+            <div class="testimonial-card__footer">
+              <div class="testimonial-card__author">Rohan Kulkarni</div>
+              <div class="testimonial-card__location">Interior Design Enthusiast · Bengaluru</div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-card__quote">
+                &ldquo;The Atlas Hand-Tufted Wool Rug and Terracotta Horizon Painting tied our whole living room palette together. Effortless browsing and wishlist curation!&rdquo;
+              </p>
+            </div>
+            <div class="testimonial-card__footer">
+              <div class="testimonial-card__author">Meera Nair</div>
+              <div class="testimonial-card__location">Creative Director · Kochi</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ATELIER CATALOGUE & SHIPPING GUIDE (Semantic Table & List) -->
+    <section id="atelier-guide" class="section section--pb-0" aria-labelledby="guide-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Atelier Reference</span>
+            <h2 id="guide-heading">Catalogue &amp; Delivery Guide</h2>
+            <p class="section-header__subtitle">
+              Compare signature materials, price ranges, and demonstration shipping tiers across all six CasaNest departments.
+            </p>
+          </div>
+        </div>
+
+        <div class="guide-layout">
+          <aside class="guide-card" aria-labelledby="craft-standards-heading">
+            <div>
+              <span class="eyebrow">Quality Promise</span>
+              <h3 id="craft-standards-heading">Craft &amp; Care Standards</h3>
+              <ul class="feature-list">
+                <li><strong>Sustainable Timber:</strong> Kiln-dried solid teak, mango wood, oak, and handwoven cane.</li>
+                <li><strong>Natural Textiles:</strong> Hand-tufted wool rugs, braided jute, and pre-washed organic cotton.</li>
+                <li><strong>Transparent Shipping:</strong> Flat ₹299 below ₹4,999; automatic free demo shipping at ₹4,999+.</li>
+                <li><strong>Local Privacy:</strong> Cart, wishlist, and order history stay in Browser Local Storage.</li>
+              </ul>
+            </div>
+            <a href="shop.html" class="btn btn-outline btn-full">Explore All 24 Products &rarr;</a>
+          </aside>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <caption class="sr-only">CasaNest Department Materials, Price Ranges, and Shipping Policy</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Department</th>
+                  <th scope="col">Signature Materials</th>
+                  <th scope="col">Price Range</th>
+                  <th scope="col">Demo Shipping</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a href="shop.html?category=furniture">Furniture</a></th>
+                  <td>Solid teak, mango wood, fluted oak &amp; rattan</td>
+                  <td>₹11,499 – ₹16,499</td>
+                  <td><span class="badge badge--success">Free Eligible</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="shop.html?category=lighting">Lighting</a></th>
+                  <td>Brushed brass, woven rattan, ceramic &amp; opal glass</td>
+                  <td>₹2,799 – ₹7,999</td>
+                  <td><span class="badge badge--neutral">Free &ge; ₹4,999</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="shop.html?category=wall-art">Wall Art</a></th>
+                  <td>Framed cotton canvas, plaster relief &amp; antique brass</td>
+                  <td>₹2,699 – ₹6,199</td>
+                  <td><span class="badge badge--neutral">Free &ge; ₹4,999</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="shop.html?category=home-decor">Home Decor</a></th>
+                  <td>Matte stoneware, honed travertine, acacia &amp; glass</td>
+                  <td>₹1,699 – ₹2,499</td>
+                  <td><span class="badge badge--neutral">₹299 / Free &ge; ₹4,999</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="shop.html?category=rugs-and-carpets">Rugs &amp; Carpets</a></th>
+                  <td>New Zealand wool, braided jute &amp; handloom kilim</td>
+                  <td>₹3,699 – ₹10,999</td>
+                  <td><span class="badge badge--neutral">Free &ge; ₹4,999</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="shop.html?category=decorative-accessories">Decorative Accessories</a></th>
+                  <td>Ivory boucl&eacute;, waffle cotton, verde marble &amp; terracotta</td>
+                  <td>₹1,599 – ₹2,499</td>
+                  <td><span class="badge badge--neutral">₹299 / Free &ge; ₹4,999</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. NEWSLETTER INTERFACE (DEMO — Section 3.1, TC-18) -->
+    <section class="section" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="newsletter-card">
+          <div>
+            <span class="eyebrow">CasaNest Journal</span>
+            <h2 id="newsletter-heading">Join Our Interior Design Dispatch</h2>
+            <p class="newsletter-card__desc">
+              Receive seasonal lookbooks, styling guides, and early previews of new artisan releases. (Demonstration interface — validated client-side).
+            </p>
+          </div>
+
+          <form id="newsletter-form" class="newsletter-form" novalidate>
+            <div class="form-group" id="newsletter-group">
+              <label for="newsletter-email" class="sr-only">Email address</label>
+              <div class="newsletter-form__row">
+                <input
+                  type="email"
+                  id="newsletter-email"
+                  name="email"
+                  class="form-control"
+                  placeholder="Enter your email address (e.g., name@domain.com)"
+                  autocomplete="email"
+                  required
+                  aria-describedby="newsletter-error"
+                >
+                <button type="submit" class="btn btn-primary btn-inline">Subscribe</button>
+              </div>
+              <span id="newsletter-error" class="form-error" role="alert">
+                Please enter a valid email address (e.g., name@domain.com).
+              </span>
+            </div>
+            <span class="newsletter-form__disclaimer">
+              Zero spam. Client-side demonstration only — no email is transmitted to any server.
+            </span>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable 4-Column Footer (Rendered by js/app.js) -->
+  <footer id="site-footer" class="site-footer" data-component="footer"></footer>
+
+  <!-- Accessible Toast Notification Region (FR-18) -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none" role="img" aria-label="CasaNest Furniture">
+  <rect width="800" height="1000" fill="#F2ECE1"/>
+  <path d="M120 1000V380C120 225.36 245.36 100 400 100C554.64 100 680 225.36 680 380V1000H120Z" fill="#E6DEC8"/>
+  <rect y="780" width="800" height="220" fill="#DDD2BE"/>
+  <!-- Mid-Century Teak Lounge Chair -->
+  <rect x="210" y="540" width="380" height="165" rx="28" fill="#8C583A"/>
+  <rect x="245" y="420" width="310" height="165" rx="26" fill="#FAF7F2" stroke="#D5CBB8" stroke-width="6"/>
+  <rect x="235" y="575" width="330" height="82" rx="18" fill="#F5EFE4"/>
+  <line x1="260" y1="705" x2="225" y2="860" stroke="#6E4127" stroke-width="20" stroke-linecap="round"/>
+  <line x1="540" y1="705" x2="575" y2="860" stroke="#6E4127" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="490" cy="515" r="46" fill="#C4633E"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none" role="img" aria-label="CasaNest Warm Organic Living Room">
+  <rect width="1200" height="900" fill="#F2ECE1"/>
+  <!-- Architectural Arch Wall -->
+  <path d="M180 900V340C180 207.452 287.452 100 420 100C552.548 100 660 207.452 660 340V900H180Z" fill="#E6DEC8"/>
+  <!-- Sunlit Window Light Cast -->
+  <polygon points="0,0 540,0 920,900 0,900" fill="#FAF7F2" fill-opacity="0.45"/>
+  <!-- Floor & Wool Rug -->
+  <rect y="690" width="1200" height="210" fill="#DFD5C3"/>
+  <ellipse cx="640" cy="790" rx="440" ry="68" fill="#FAF7F2" stroke="#C4633E" stroke-width="4" stroke-dasharray="14 10"/>
+  <!-- Framed Wall Art -->
+  <rect x="760" y="150" width="240" height="310" rx="8" fill="#FAF7F2" stroke="#1F3A2E" stroke-width="10"/>
+  <circle cx="880" cy="275" r="56" fill="#C4633E" fill-opacity="0.85"/>
+  <path d="M810 380C845 330 915 330 950 380" stroke="#1F3A2E" stroke-width="8" stroke-linecap="round"/>
+  <!-- Mid-Century Teak Accent Chair -->
+  <rect x="270" y="510" width="260" height="140" rx="22" fill="#8C583A"/>
+  <rect x="290" y="455" width="220" height="95" rx="18" fill="#FAF7F2" stroke="#D5CBB8" stroke-width="4"/>
+  <rect x="285" y="540" width="230" height="58" rx="14" fill="#F5EFE4"/>
+  <line x1="305" y1="650" x2="280" y2="770" stroke="#6E4127" stroke-width="14" stroke-linecap="round"/>
+  <line x1="495" y1="650" x2="520" y2="770" stroke="#6E4127" stroke-width="14" stroke-linecap="round"/>
+  <!-- Mango Wood Coffee Table & Stoneware Vases -->
+  <rect x="610" y="625" width="350" height="24" rx="10" fill="#7D4E32"/>
+  <line x1="655" y1="649" x2="640" y2="770" stroke="#6E4127" stroke-width="14" stroke-linecap="round"/>
+  <line x1="915" y1="649" x2="930" y2="770" stroke="#6E4127" stroke-width="14" stroke-linecap="round"/>
+  <!-- Kanso Ceramic Vases -->
+  <path d="M710 625C700 580 715 540 735 540C755 540 770 580 760 625H710Z" fill="#C4633E"/>
+  <path d="M775 625C768 592 778 565 792 565C806 565 816 592 809 625H775Z" fill="#FAF7F2" stroke="#D5CBB8" stroke-width="3"/>
+  <!-- Botanical Stems -->
+  <path d="M735 540C735 495 760 460 785 445" stroke="#1F3A2E" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="775" cy="458" rx="18" ry="9" transform="rotate(-28 775 458)" fill="#1F3A2E"/>
+  <ellipse cx="748" cy="488" rx="16" ry="8" transform="rotate(24 748 488)" fill="#2D5241"/>
+</svg>

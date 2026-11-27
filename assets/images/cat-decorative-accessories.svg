@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none" role="img" aria-label="CasaNest Decorative Accessories">
+  <rect width="800" height="1000" fill="#F2ECE1"/>
+  <rect y="770" width="800" height="230" fill="#E0D5C1"/>
+  <!-- Terracotta Planter on Solid Teak Stand -->
+  <line x1="290" y1="620" x2="290" y2="830" stroke="#7D4E32" stroke-width="22" stroke-linecap="round"/>
+  <line x1="510" y1="620" x2="510" y2="830" stroke="#7D4E32" stroke-width="22" stroke-linecap="round"/>
+  <line x1="290" y1="735" x2="510" y2="735" stroke="#6E4127" stroke-width="20" stroke-linecap="round"/>
+  <path d="M270 430H530L505 700C501 735 472 760 436 760H364C328 760 299 735 295 700L270 430Z" fill="#C4633E"/>
+  <!-- Indoor Botanical Foliage -->
+  <ellipse cx="330" cy="320" rx="65" ry="110" transform="rotate(-22 330 320)" fill="#1F3A2E"/>
+  <ellipse cx="465" cy="310" rx="68" ry="118" transform="rotate(20 465 310)" fill="#2D5241"/>
+  <ellipse cx="400" cy="275" rx="58" ry="125" fill="#1F3A2E"/>
+</svg>

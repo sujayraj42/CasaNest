@@ -1,0 +1,10 @@
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated submission ZIP archives (exceed GitHub 100 MB single-file limit)
+*.zip
+
+# Working prompt scratchpad
+prompt.md

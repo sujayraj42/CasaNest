@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none" role="img" aria-label="CasaNest Rugs and Carpets">
+  <rect width="800" height="1000" fill="#EAE1D0"/>
+  <!-- Hand-Tufted Geometric Wool Area Rug -->
+  <rect x="140" y="130" width="520" height="740" rx="16" fill="#FAF7F2" stroke="#C4633E" stroke-width="12"/>
+  <rect x="185" y="175" width="430" height="650" rx="8" stroke="#1F3A2E" stroke-width="8"/>
+  <!-- Moroccan Diamond Motif -->
+  <polygon points="400,250 530,500 400,750 270,500" fill="#F2ECE1" stroke="#C4633E" stroke-width="10"/>
+  <polygon points="400,360 475,500 400,640 325,500" fill="#1F3A2E"/>
+  <circle cx="400" cy="500" r="32" fill="#C4633E"/>
+</svg>

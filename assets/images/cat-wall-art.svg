@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none" role="img" aria-label="CasaNest Wall Art">
+  <rect width="800" height="1000" fill="#F2ECE1"/>
+  <!-- Oak Gallery Frame -->
+  <rect x="150" y="140" width="500" height="720" rx="12" fill="#FAF7F2" stroke="#8C583A" stroke-width="24"/>
+  <rect x="210" y="200" width="380" height="600" fill="#EFE8DA"/>
+  <!-- Abstract Botanical & Terracotta Arch Artwork -->
+  <path d="M270 720V430C270 358.203 328.203 300 400 300C471.797 300 530 358.203 530 430V720H270Z" fill="#C4633E"/>
+  <circle cx="350" cy="390" r="58" fill="#FAF7F2"/>
+  <path d="M340 720C340 590 410 500 490 450" stroke="#1F3A2E" stroke-width="14" stroke-linecap="round"/>
+  <ellipse cx="435" cy="520" rx="38" ry="18" transform="rotate(-30 435 520)" fill="#1F3A2E"/>
+  <ellipse cx="385" cy="590" rx="36" ry="17" transform="rotate(25 385 590)" fill="#1F3A2E"/>
+</svg>

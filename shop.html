@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the complete CasaNest home decor catalogue with search, category and price filters, and sorting.">
+  <title>Shop Home Decor — CasaNest</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo-emblem.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script defer src="js/products.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/app.js"></script>
+  <script defer src="js/shop.js"></script>
+</head>
+<body data-page="shop">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header id="site-header" class="site-header" data-component="header"></header>
+
+  <main id="main-content" class="site-main">
+    <section class="page-banner" aria-labelledby="shop-page-heading">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span class="breadcrumb__current" id="shop-breadcrumb-current" aria-current="page">Shop All Decor</span>
+        </nav>
+        <div class="shop-header shop-header--flush">
+          <div>
+            <span class="eyebrow" id="shop-page-eyebrow">Complete Catalogue</span>
+            <h1 id="shop-page-heading" class="page-banner__title">All Home Decor</h1>
+            <p class="page-banner__desc" id="shop-page-desc">
+              Browse 24 artisan-crafted pieces across Furniture, Lighting, Wall Art, Home Decor, Rugs and Carpets, and Decorative Accessories.
+            </p>
+          </div>
+          <div class="shop-results-count" id="shop-results-count" aria-live="polite">
+            Showing 24 of 24 products
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="shop-root" aria-label="Product Catalogue">
+      <div class="container">
+        <!-- Control Toolbar: Search, Category, Price, Sort, Wishlist Toggle, Clear -->
+        <div class="shop-toolbar" role="region" aria-label="Catalogue Filters and Sorting">
+          <div class="shop-toolbar__controls">
+            <div class="form-group search-field">
+              <label for="shop-search" class="form-label">Search Products</label>
+              <div class="search-field__wrap">
+                <span class="search-field__icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                  </svg>
+                </span>
+                <input
+                  type="search"
+                  id="shop-search"
+                  class="form-control"
+                  placeholder="Search by name, material, or category..."
+                  autocomplete="off"
+                >
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="shop-price-select" class="form-label">Price Range</label>
+              <select id="shop-price-select" class="form-control form-select">
+                <option value="all">All Prices</option>
+                <option value="0-2500">Under ₹2,500</option>
+                <option value="2500-6000">₹2,500 – ₹6,000</option>
+                <option value="6000-12000">₹6,000 – ₹12,000</option>
+                <option value="12000-999999">Above ₹12,000</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="shop-sort-select" class="form-label">Sort By</label>
+              <select id="shop-sort-select" class="form-control form-select">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="discount">Highest Discount</option>
+                <option value="rating">Top Rated</option>
+              </select>
+            </div>
+
+            <button
+              type="button"
+              id="shop-wishlist-toggle"
+              class="wishlist-toggle-btn"
+              aria-pressed="false"
+            >
+              <span aria-hidden="true">&#9825;</span>
+              <span>Wishlist Only</span>
+            </button>
+
+            <button
+              type="button"
+              id="shop-reset-btn"
+              class="btn btn-outline btn-inline"
+            >
+              Reset
+            </button>
+          </div>
+
+          <!-- Category Filter Pills (All + 6 Categories) -->
+          <div
+            id="shop-category-pills"
+            class="category-pills"
+            role="group"
+            aria-label="Filter by product category"
+          ></div>
+        </div>
+
+        <!-- Active Filter Chips Summary -->
+        <div id="shop-active-filters" class="active-filters" aria-live="polite"></div>
+
+        <!-- Product Card Grid -->
+        <div id="shop-products-grid" class="products-grid" aria-live="polite"></div>
+
+        <!-- Empty Results State -->
+        <div id="shop-empty-state" class="empty-state" hidden>
+          <div class="empty-state__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+          </div>
+          <h2 class="empty-state__title" id="shop-empty-title">No Matching Products Found</h2>
+          <p class="empty-state__desc" id="shop-empty-desc">
+            We couldn't find any home decor items matching your current search or filter criteria. Try broadening your filters or resetting the catalogue.
+          </p>
+          <div class="empty-state__actions">
+            <button type="button" id="shop-empty-reset-btn" class="btn btn-primary btn-inline">
+              Reset All Filters
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer" data-component="footer"></footer>
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

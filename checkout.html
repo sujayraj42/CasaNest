@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Demonstration checkout with client-side JavaScript validation on CasaNest.">
+  <title>Checkout (Demo) — CasaNest</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo-emblem.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script defer src="js/products.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/app.js"></script>
+  <script defer src="js/checkout.js"></script>
+</head>
+<body data-page="checkout">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header id="site-header" class="site-header" data-component="header"></header>
+
+  <main id="main-content" class="site-main">
+    <section class="page-banner" aria-labelledby="checkout-page-heading">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="cart.html">Shopping Cart</a>
+          <span aria-hidden="true">/</span>
+          <span class="breadcrumb__current" aria-current="page">Checkout</span>
+        </nav>
+        <h1 id="checkout-page-heading" class="page-banner__title">Checkout (Demonstration Only)</h1>
+        <p class="page-banner__desc">
+          Complete your delivery information below. All data is validated client-side and persisted locally in your browser.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="checkout-root" aria-label="Checkout Form and Order Summary">
+      <div class="container">
+        <!-- Prominent Demonstration Disclaimer Banner (Section 3.5 & Section 11.5) -->
+        <div class="notice-banner notice-banner--demo" role="note">
+          <div>
+            <div class="notice-banner__title">Demonstration Checkout Only — No Real Payment Is Processed</div>
+            <p class="notice-banner__text">
+              This academic demonstration does not connect to any payment gateway or external server. Please enter <strong>fictional or test customer details only</strong>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Empty Cart Notice (Shown only if user visits checkout.html with an empty cart) -->
+        <div id="checkout-empty-warning" class="notice-banner" hidden>
+          <div class="notice-banner__row">
+            <div>
+              <div class="notice-banner__title">Your Shopping Cart Is Currently Empty</div>
+              <p class="notice-banner__text">
+                You can still test form validation below, or add items from the catalogue before placing a demonstration order.
+              </p>
+            </div>
+            <a href="shop.html" class="btn btn-primary btn-inline">Browse Catalogue</a>
+          </div>
+        </div>
+
+        <form id="checkout-form" class="checkout-layout" novalidate>
+          <!-- Left Column: Customer Delivery Details & Payment Simulation -->
+          <div class="checkout-form">
+            <!-- Step 1: Customer & Shipping Information -->
+            <div class="checkout-section">
+              <div class="checkout-section__header checkout-section__header--split">
+                <div class="checkout-section__step-group">
+                  <span class="checkout-section__step" aria-hidden="true">1</span>
+                  <h2>Customer &amp; Delivery Address</h2>
+                </div>
+                <button
+                  type="button"
+                  id="checkout-clear-prefill"
+                  class="btn btn-ghost btn-inline btn-compact"
+                  hidden
+                >
+                  Clear Saved Profile
+                </button>
+              </div>
+
+              <div class="form-grid">
+                <div class="form-group form-group--full" id="group-fullName">
+                  <label for="checkout-name" class="form-label">
+                    Full Name <span class="form-label__required" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="checkout-name"
+                    name="fullName"
+                    class="form-control"
+                    placeholder="e.g., Aarav Sharma"
+                    autocomplete="name"
+                    required
+                    aria-describedby="error-fullName"
+                  >
+                  <span id="error-fullName" class="form-error" role="alert">
+                    Please enter your full name (at least 3 alphabetic characters).
+                  </span>
+                </div>
+
+                <div class="form-group" id="group-email">
+                  <label for="checkout-email" class="form-label">
+                    Email Address <span class="form-label__required" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="checkout-email"
+                    name="email"
+                    class="form-control"
+                    placeholder="e.g., aarav.sharma@example.com"
+                    autocomplete="email"
+                    required
+                    aria-describedby="error-email"
+                  >
+                  <span id="error-email" class="form-error" role="alert">
+                    Please enter a valid email address (e.g., name@domain.com).
+                  </span>
+                </div>
+
+                <div class="form-group" id="group-phone">
+                  <label for="checkout-phone" class="form-label">
+                    Phone Number <span class="form-label__required" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="tel"
+                    id="checkout-phone"
+                    name="phone"
+                    class="form-control"
+                    placeholder="10-digit mobile (e.g., 9876543210)"
+                    maxlength="10"
+                    inputmode="numeric"
+                    autocomplete="tel"
+                    required
+                    aria-describedby="hint-phone error-phone"
+                  >
+                  <span id="hint-phone" class="form-hint">10-digit Indian mobile number starting with 6–9.</span>
+                  <span id="error-phone" class="form-error" role="alert">
+                    Please enter a valid 10-digit Indian mobile number starting with 6, 7, 8, or 9.
+                  </span>
+                </div>
+
+                <div class="form-group form-group--full" id="group-address">
+                  <label for="checkout-address" class="form-label">
+                    Complete Street Address <span class="form-label__required" aria-hidden="true">*</span>
+                  </label>
+                  <textarea
+                    id="checkout-address"
+                    name="address"
+                    class="form-control form-textarea"
+                    placeholder="House/Flat No., Building Name, Street, Locality / Landmark (minimum 10 characters)"
+                    autocomplete="street-address"
+                    required
+                    aria-describedby="error-address"
+                  ></textarea>
+                  <span id="error-address" class="form-error" role="alert">
+                    Please enter a complete street address (at least 10 characters).
+                  </span>
+                </div>
+              </div>
+
+              <div class="form-grid--3" style="margin-top: 16px;">
+                <div class="form-group" id="group-city">
+                  <label for="checkout-city" class="form-label">
+                    City <span class="form-label__required" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="checkout-city"
+                    name="city"
+                    class="form-control"
+                    placeholder="e.g., Bengaluru"
+                    autocomplete="address-level2"
+                    required
+                    aria-describedby="error-city"
+                  >
+                  <span id="error-city" class="form-error" role="alert">
+                    Please enter a valid city name.
+                  </span>
+                </div>
+
+                <div class="form-group" id="group-state">
+                  <label for="checkout-state" class="form-label">
+                    State <span class="form-label__required" aria-hidden="true">*</span>
+                  </label>
+                  <select
+                    id="checkout-state"
+                    name="state"
+                    class="form-control form-select"
+                    autocomplete="address-level1"
+                    required
+                    aria-describedby="error-state"
+                  >
+                    <option value="">Select State</option>
+                    <option value="Andhra Pradesh">Andhra Pradesh</option>
+                    <option value="Assam">Assam</option>
+                    <option value="Bihar">Bihar</option>
+                    <option value="Chandigarh">Chandigarh</option>
+                    <option value="Chhattisgarh">Chhattisgarh</option>
+                    <option value="Delhi">Delhi (NCT)</option>
+                    <option value="Goa">Goa</option>
+                    <option value="Gujarat">Gujarat</option>
+                    <option value="Haryana">Haryana</option>
+                    <option value="Himachal Pradesh">Himachal Pradesh</option>
+                    <option value="Jammu and Kashmir">Jammu and Kashmir</option>
+                    <option value="Jharkhand">Jharkhand</option>
+                    <option value="Karnataka">Karnataka</option>
+                    <option value="Kerala">Kerala</option>
+                    <option value="Madhya Pradesh">Madhya Pradesh</option>
+                    <option value="Maharashtra">Maharashtra</option>
+                    <option value="Odisha">Odisha</option>
+                    <option value="Punjab">Punjab</option>
+                    <option value="Rajasthan">Rajasthan</option>
+                    <option value="Tamil Nadu">Tamil Nadu</option>
+                    <option value="Telangana">Telangana</option>
+                    <option value="Uttar Pradesh">Uttar Pradesh</option>
+                    <option value="Uttarakhand">Uttarakhand</option>
+                    <option value="West Bengal">West Bengal</option>
+                  </select>
+                  <span id="error-state" class="form-error" role="alert">
+                    Please select your state.
+                  </span>
+                </div>
+
+                <div class="form-group" id="group-pinCode">
+                  <label for="checkout-pin" class="form-label">
+                    PIN Code <span class="form-label__required" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="checkout-pin"
+                    name="pinCode"
+                    class="form-control"
+                    placeholder="6-digit PIN (e.g., 560038)"
+                    maxlength="6"
+                    inputmode="numeric"
+                    autocomplete="postal-code"
+                    required
+                    aria-describedby="error-pinCode"
+                  >
+                  <span id="error-pinCode" class="form-error" role="alert">
+                    Please enter a valid 6-digit Indian PIN code (cannot start with 0).
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2: Payment Method Selection (Demonstration Only) -->
+            <div class="checkout-section">
+              <div class="checkout-section__header">
+                <span class="checkout-section__step" aria-hidden="true">2</span>
+                <h2>Payment Method (Demonstration Only)</h2>
+              </div>
+
+              <div class="form-group" id="group-paymentMethod">
+                <div
+                  class="payment-methods"
+                  id="checkout-payment-methods"
+                  role="radiogroup"
+                  aria-label="Select a demonstration payment method"
+                  aria-describedby="error-paymentMethod"
+                >
+                  <label class="payment-option">
+                    <input
+                      type="radio"
+                      name="paymentMethod"
+                      value="UPI Instant Pay (Demo)"
+                      class="payment-option__radio"
+                    >
+                    <div class="payment-option__content">
+                      <div class="payment-option__title-row">
+                        <span class="payment-option__title">UPI Instant Pay (Demo)</span>
+                        <span class="badge badge--neutral">Simulated</span>
+                      </div>
+                      <p class="payment-option__desc">
+                        Instant demonstration confirmation — no UPI ID or PIN is collected.
+                      </p>
+                    </div>
+                  </label>
+
+                  <label class="payment-option">
+                    <input
+                      type="radio"
+                      name="paymentMethod"
+                      value="Credit / Debit Card (Demo)"
+                      class="payment-option__radio"
+                    >
+                    <div class="payment-option__content">
+                      <div class="payment-option__title-row">
+                        <span class="payment-option__title">Credit / Debit Card (Demo)</span>
+                        <span class="badge badge--neutral">Simulated</span>
+                      </div>
+                      <p class="payment-option__desc">
+                        Simulated card authorization — never enter real card numbers or CVV codes.
+                      </p>
+                    </div>
+                  </label>
+
+                  <label class="payment-option">
+                    <input
+                      type="radio"
+                      name="paymentMethod"
+                      value="Cash on Delivery (Demo)"
+                      class="payment-option__radio"
+                    >
+                    <div class="payment-option__content">
+                      <div class="payment-option__title-row">
+                        <span class="payment-option__title">Cash on Delivery (Demo)</span>
+                        <span class="badge badge--neutral">Simulated</span>
+                      </div>
+                      <p class="payment-option__desc">
+                        Demonstration pay-on-delivery option recorded in your local Order History.
+                      </p>
+                    </div>
+                  </label>
+                </div>
+
+                <span id="error-paymentMethod" class="form-error" role="alert">
+                  Please select a demonstration payment method to continue.
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Sticky Order Summary Sidebar -->
+          <aside class="summary-card" aria-labelledby="checkout-summary-heading">
+            <h2 id="checkout-summary-heading" class="summary-card__title">Order Summary</h2>
+
+            <div id="checkout-summary-items" class="summary-items"></div>
+
+            <div class="summary-card__rows">
+              <div class="summary-row">
+                <span id="checkout-subtotal-label">Subtotal (0 items)</span>
+                <strong id="checkout-subtotal-val">₹0</strong>
+              </div>
+              <div class="summary-row" id="checkout-shipping-row">
+                <span>Shipping (Standard)</span>
+                <strong id="checkout-shipping-val">₹0</strong>
+              </div>
+              <div class="summary-row summary-row--total">
+                <span>Grand Total</span>
+                <strong id="checkout-grand-total-val">₹0</strong>
+              </div>
+            </div>
+
+            <div class="summary-card__actions">
+              <button type="submit" id="checkout-submit-btn" class="btn btn-primary btn-full">
+                Place Order (Demo) &rarr;
+              </button>
+              <a href="cart.html" class="btn btn-outline btn-full">
+                &larr; Return to Cart
+              </a>
+            </div>
+
+            <p class="summary-card__note">
+              Generates a unique <code>CN-YYYYMMDD-XXXX</code> demo Order ID and saves to Local Storage.
+            </p>
+          </aside>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer" data-component="footer"></footer>
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Review your selected CasaNest home decor items, update quantities, and view shipping totals.">
+  <title>Shopping Cart — CasaNest</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo-emblem.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script defer src="js/products.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body data-page="cart">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header id="site-header" class="site-header" data-component="header"></header>
+
+  <main id="main-content" class="site-main">
+    <section class="page-banner" aria-labelledby="cart-page-heading">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="shop.html">Shop</a>
+          <span aria-hidden="true">/</span>
+          <span class="breadcrumb__current" aria-current="page">Shopping Cart</span>
+        </nav>
+        <h1 id="cart-page-heading" class="page-banner__title">Your Shopping Cart</h1>
+        <p class="page-banner__desc">
+          Review your selected home decor pieces and adjust quantities. Complimentary demonstration shipping applies automatically on orders of ₹4,999 or above.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="cart-root" aria-label="Shopping Cart Contents">
+      <div class="container">
+        <!-- Populated dynamically by CasaNest.Cart.initCartPage() in js/cart.js -->
+        <div id="cart-content-mount" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer" data-component="footer"></footer>
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
