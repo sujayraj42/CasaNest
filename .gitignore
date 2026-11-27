@@ -3,8 +3,6 @@
 .DS_Store
 Thumbs.db
 
-# Generated submission ZIP archives (exceed GitHub 100 MB single-file limit)
+# Generated submission archives (exceed GitHub's 100 MB file limit)
+dist/
 *.zip
-
-# Working prompt scratchpad
-prompt.md

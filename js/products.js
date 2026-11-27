@@ -119,8 +119,6 @@
   global.CasaNest.Catalog = Object.freeze({
     PRODUCTS,
     CATEGORIES,
-    GALLERY_ANGLES,
-    getAllProducts: () => [...PRODUCTS],
     getProductById: (id) => (typeof id === "string" ? PRODUCT_MAP.get(id.trim()) || null : null),
     getProductsByCategory: (slug) => (!slug || slug === "all" ? [...PRODUCTS] : PRODUCTS.filter((p) => p.categorySlug === slug)),
     getFeaturedProducts: () => PRODUCTS.filter((p) => p.featured),

@@ -29,35 +29,53 @@ CasaNest is a client-side home decor e-commerce web application built strictly w
 
 ---
 
-## Complete Source Code Structure
+## Project Structure
 
 ```text
 CasaNest/
-├── index.html                        # Homepage (Hero, Categories, Featured, Guide Table, Newsletter)
-├── shop.html                         # 24-SKU Catalogue (Search, Category/Price Filters, 5-Mode Sort)
-├── product.html                      # Dynamic Product Details (?id=...), 5-Angle Gallery & Spec Table
-├── cart.html                         # Shopping Cart (1–10 Steppers, Free-Shipping Bar, Totals)
-├── checkout.html                     # Validated Demo Checkout Form & Order Placement
-├── orders.html                       # Persistent Order History Ledger
+├── index.html                  # Homepage (Hero, Categories, Featured, Guide Table, Newsletter)
+├── shop.html                   # 24-SKU Catalogue (Search, Category/Price Filters, 5-Mode Sort)
+├── product.html                # Product Details (?id=...), 5-Angle Gallery & Spec Table
+├── cart.html                   # Shopping Cart (1–10 Steppers, Free-Shipping Bar, Totals)
+├── checkout.html               # Validated Demo Checkout Form & Order Placement
+├── orders.html                 # Order History Ledger
 ├── css/
-│   ├── style.css                     # Core design tokens (:root), Flexbox/Grid layouts & components
-│   └── responsive.css                # Tablet (<1024px), Mobile (<768px) & Small Mobile (<480px)
+│   ├── style.css               # Design tokens (:root), Flexbox/Grid layouts & components
+│   └── responsive.css          # Tablet (<1024px), Mobile (<768px) & Small Mobile (<480px)
 ├── js/
-│   ├── products.js                   # Immutable 24-SKU catalogue & gallery map (CasaNest.Catalog)
-│   ├── storage.js                    # Local Storage JSON CRUD & auto-recovery (CasaNest.Storage)
-│   ├── cart.js                       # Cart & Wishlist state/pricing engine (CasaNest.Cart / Wishlist)
-│   ├── app.js                        # Shared header, mobile drawer, footer, badges & toasts
-│   ├── shop.js                       # Shop search, filter & sort controller
-│   ├── product.js                    # Product detail, 5-angle gallery & spec table controller
-│   ├── checkout.js                   # Form validation & CN-YYYYMMDD-XXXX order generator
-│   └── orders.js                     # Order confirmation & history ledger controller
+│   ├── products.js             # 24-SKU catalogue & gallery map (CasaNest.Catalog)
+│   ├── storage.js              # Local Storage JSON CRUD & auto-recovery (CasaNest.Storage)
+│   ├── cart.js                 # Cart & Wishlist state/pricing + cart page controller
+│   ├── app.js                  # Shared header, mobile drawer, footer, badges & toasts
+│   ├── shop.js                 # Shop search, filter & sort controller
+│   ├── product.js              # Product detail, gallery & spec table controller
+│   ├── checkout.js             # Form validation & order ID generator
+│   └── orders.js               # Order confirmation & history controller
 ├── assets/
-│   ├── icons/logo-emblem.svg         # Brand emblem & favicon
+│   ├── icons/logo-emblem.svg   # Brand emblem & favicon
 │   └── images/
-│       ├── *.svg                     # Offline-resilient hero, category & fallback SVG artwork
-│       └── products/<SKU>/           # 5-angle studio renders (front, side, back, top, angle-45)
-└── README.md                         # Project documentation & setup guide
+│       ├── *.svg               # Hero, category & fallback artwork
+│       └── products/<SKU>/     # Studio renders (front, side, back, top, angle-45)
+├── docs/                       # Project deliverables
+│   ├── CasaNest_Project_Report.pdf
+│   ├── CasaNest_Project_Report.docx
+│   ├── CasaNest_Project_Presentation.pptx
+│   └── CasaNest_Website_Development_Plan.pdf
+├── prompts/                    # AI prompts used during the project
+│   ├── product-image-prompts.md
+│   ├── CasaNest_Product_Image_Prompts.pdf
+│   └── gamma-presentation-prompt.md
+├── .nojekyll                   # Serve as plain static site on GitHub Pages
+└── README.md
 ```
+
+---
+
+## Deploy on GitHub Pages
+
+1. Push this folder to a **public** GitHub repository.
+2. Go to **Settings → Pages → Build and deployment**, choose branch **`main`** and folder **`/ (root)`**, then **Save**.
+3. The site goes live at `https://<username>.github.io/<repo-name>/`.
 
 ---
 
